@@ -1,0 +1,38 @@
+@font-face {
+    font-family: IBM;
+    src: url(../fonts/AcPlus_IBM_VGA_9x16.ttf);
+}
+
+:root {
+    font-family: IBM, sans-serif;
+    --bg-primary: #000000;
+    --bg-secondary: #292929;
+    --text-primary: #ffffff;
+    --text-secondary: #aaaaaa;
+    --accent-primary: #00ff00;
+    --accent-secondary: #55ff55;
+}
+
+* {
+    font-size: 1.4rem;
+    color: var(--text-primary);
+}
+
+body {
+    background-color: var(--bg-primary);
+    padding: 1rem 10rem;
+}
+
+a {
+    text-decoration: none;
+}
+
+a:hover {
+    color: var(--accent-secondary);
+}
+
+h1 {
+    font-size: 150%;
+    margin: 0;
+    padding: 0;
+}

@@ -1,7 +1,17 @@
+<!DOCTYPE html>
 <html>
+  <head>
+    <title>Mini Messageboard</title>
+    <link rel="stylesheet" href="/css/global.css">
+    <link rel="stylesheet" href="/css/message.css">
+  </head>
+  
   <body>
-    <%= message.text %>
-    <%= message.user %>
-    <%= message.added %>
+    <a href="/">>> Return Home</a>
+    <div class="messageBox">
+        <div class="messageText"><%= message.text %></div>
+        <div>From: <%= message.user %></div>
+        <div>Date: <%= message.added %></div>
+    </div>
   </body>
 </html>

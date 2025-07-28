@@ -1,0 +1,16 @@
+body {
+    display: flex;
+    flex-direction: column;
+    gap: 1rem;
+}
+
+.messageBox {
+    padding: 0.75rem;
+    display: flex;
+    flex-direction: column;
+    background-color: var(--bg-secondary);
+}
+
+.messageText {
+    font-size: 130%;
+}
