@@ -1,10 +1,11 @@
 const { Router } = require("express");
 const indexRouter = Router();
 
-const messageStorage = require("../storages/messageStorage.js")
+const indexController = require("../controllers/indexController.js");
+const messageStorage = require("../storages/messageStorage.js");
 
-indexRouter.get("/", (req, res) => {
-  res.render("index", { title: "Mini Messageboard", messages: messageStorage.messages });
-});
+console.log('indexController:', indexController);
+
+indexRouter.get("/", indexController.getAllMessages);
 
 module.exports = indexRouter;

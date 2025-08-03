@@ -16,7 +16,7 @@
         <% messages.forEach((message) => { %>
             <div class="messageBox">
                 <div class="messageText"><%= message.text %></div>
-                <div>From: <%= message.user %></div>
+                <div>From: <%= message.name %></div>
                 <div>Date: <%= message.added %></div>
                 <a href="/messages/<%= message.id %>">>> View Message</a>
             </div>
